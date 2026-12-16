@@ -2,7 +2,7 @@
 
 **Generated:** July 8, 2025  
 **Project:** SuperLearner OTP Educational Platform  
-**Location:** `/home/home/p/g/n/superlearner`
+**Location:** `../superlearner`
 
 ## Executive Summary
 

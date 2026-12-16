@@ -1,6 +1,6 @@
 # Analysis of Prompt 04: Phase 1 Enhanced Prompts Status
 
-**Document:** `/home/home/p/g/n/superlearner/prompts/04_phase-1-enhanced-prompts-revised.md`  
+**Document:** `../superlearner/prompts/04_phase-1-enhanced-prompts-revised.md`  
 **Analysis Date:** July 8, 2025  
 **Current Implementation Status:** Advanced
 
